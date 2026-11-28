@@ -26,7 +26,7 @@ noob dev
   <h2>tools & tech i like</h2>
 
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,vim,linux,arch,cs,py,js,nodejs" />
+    <img src="https://skillicons.dev/icons?i=arch,cs,py,rs" />
   </a>
   <hr>
   
