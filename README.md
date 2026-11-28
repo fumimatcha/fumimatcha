@@ -13,20 +13,14 @@ noob dev
     hi: "hey it's fumi!",
     langs: ["es", "en", "pt", "jp"],
     timezone: "America/Argentina/Buenos_Aires"
-  },
-  most_used: [
-    "python",
-    "javaScript",
-    "next.js",
-    "gdscript"
-  ]
+  }
 }
 ```
 
   <h2>tools & tech i like</h2>
 
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=arch,cs,py,rs" />
+    <img src="https://skillicons.dev/icons?i=arch,cs,py,rust" />
   </a>
   <hr>
   
